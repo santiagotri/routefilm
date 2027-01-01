@@ -8,6 +8,7 @@
       content="Create a travel video on a 3D globe. Add cities or countries, customize the route and export locally."
     />
     <meta name="theme-color" content="#eff3f7" />
+    <meta name="author" content="@santiagotri" />
     <title>Routefilm · Travel video editor</title>
     <link
       rel="icon"
@@ -252,8 +253,34 @@ button.quiet {
   height: 100dvh;
   display: grid;
   grid-template-columns: var(--rail) 1fr;
-  grid-template-rows: var(--bar) minmax(0, 1fr);
+  grid-template-rows: var(--bar) minmax(0, 1fr) auto;
   overflow: hidden;
+}
+.byline {
+  grid-column: 1 / -1;
+  display: flex;
+  flex: none;
+  justify-content: center;
+  padding-bottom: env(safe-area-inset-bottom, 0);
+}
+.byline a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 32px;
+  padding-inline: 10px;
+  border-radius: 6px;
+  color: var(--muted);
+  font-size: 13px;
+  text-decoration: none;
+}
+.byline strong {
+  color: var(--blue);
+  font-weight: 570;
+}
+.byline a:is(:hover, :focus-visible) strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 #bar {
   grid-column: 1/-1;
@@ -492,7 +519,7 @@ main {
   border: 1px solid #dfe4eb;
   border-radius: 17px;
   overflow: hidden;
-  margin: 0 9px 9px 0;
+  margin: 0 9px 0 0;
 }
 #preview {
   display: grid;
@@ -909,6 +936,7 @@ progress {
 #app.full #bar,
 #app.full #itinerary,
 #app.full #settings,
+#app.full .byline,
 #app.full #tabs {
   display: none;
 }
@@ -989,7 +1017,6 @@ progress {
   #app {
     display: flex;
     flex-direction: column;
-    padding-bottom: 6px;
   }
   #bar {
     height: 55px;
@@ -1244,6 +1271,14 @@ details pre {
         </section>
         <aside id="settings"></aside>
       </main>
+      <footer class="byline">
+        <a href="https://github.com/santiagotri" target="_blank" rel="noopener noreferrer" lang="en">
+          by <strong>@santiagotri</strong>
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4 12 12 4M5 4h7v7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </footer>
     </div>
     <dialog id="modal" aria-labelledby="heading"></dialog>
     <div id="toast" role="status" aria-live="polite"></div>
