@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "lang": "en",
+  "title": "Northbound",
+  "year": 2026,
+  "duration": 30,
+  "ratio": "9:16",
+  "music": "horizon",
+  "counter": true,
+  "flags": true,
+  "showCountry": true,
+  "months": true,
+  "ending": true,
+  "stops": [
+    {
+      "name": "New York",
+      "country": "United States",
+      "iso": "US",
+      "lat": 40.71427,
+      "lon": -74.00597,
+      "month": 6,
+      "mode": "Plane"
+    },
+    {
+      "name": "Paris",
+      "country": "France",
+      "iso": "FR",
+      "lat": 48.85341,
+      "lon": 2.3488,
+      "month": 6,
+      "mode": "Train"
+    },
+    {
+      "name": "Amsterdam",
+      "country": "The Netherlands",
+      "iso": "NL",
+      "lat": 52.37403,
+      "lon": 4.88969,
+      "month": 7,
+      "mode": "Car"
+    },
+    {
+      "name": "Copenhagen",
+      "country": "Denmark",
+      "iso": "DK",
+      "lat": 55.67594,
+      "lon": 12.56553,
+      "month": 7,
+      "mode": "Boat"
+    },
+    {
+      "name": "Oslo",
+      "country": "Norway",
+      "iso": "NO",
+      "lat": 59.91273,
+      "lon": 10.74609,
+      "month": 8,
+      "mode": "Train"
+    },
+    {
+      "name": "Stockholm",
+      "country": "Sweden",
+      "iso": "SE",
+      "lat": 59.32938,
+      "lon": 18.06871,
+      "month": 8,
+      "mode": "Plane"
+    }
+  ]
+}

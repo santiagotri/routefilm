@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Create a travel video on a 3D globe. Add cities or countries, customize the route and export locally."
+    />
+    <meta name="theme-color" content="#eff3f7" />
+    <title>Routefilm · Travel video editor</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%230066ed'/%3E%3Cpath fill='white' d='m6 16 20-10-10 20-2-8z'/%3E%3C/svg%3E"
+    />
+    <!-- styles -->
+  </head>
+  <body>
+    <div id="app" data-panel="preview">
+      <header id="bar"></header>
+      <nav id="tabs"></nav>
+      <aside id="itinerary"></aside>
+      <main>
+        <section id="preview">
+          <div id="stageHeader"></div>
+          <div id="stage">
+            <canvas width="540" height="960" id="screen" aria-label="Travel video"></canvas>
+            <div id="load" role="status">Routefilm</div>
+          </div>
+          <div id="player"></div>
+        </section>
+        <aside id="settings"></aside>
+      </main>
+    </div>
+    <dialog id="modal" aria-labelledby="heading"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <input hidden type="file" id="open" accept=".json,application/json" />
+    <input hidden type="file" id="sound" accept="audio/*,.mp3,.m4a,.wav" />
+    <noscript>Routefilm needs JavaScript to run.</noscript>
+    <!-- scripts -->
+  </body>
+</html>

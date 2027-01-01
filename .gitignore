@@ -1,0 +1,17 @@
+.DS_Store
+node_modules/
+downloads/
+local/
+private/
+.env
+.env.*
+*.mp4
+*.webm
+*.mov
+*.mp3
+*.wav
+*.m4a
+!assets/horizon.m4a
+*.json
+!assets/*.json
+!examples/*.json
